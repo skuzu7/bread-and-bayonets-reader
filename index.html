@@ -23,9 +23,9 @@
   section h2{font-family:Georgia,serif;font-size:39px;line-height:1.1;letter-spacing:-.025em;margin:0 0 15px}.section-lead{font-size:16.5px;color:#43596b;max-width:760px;margin:0 0 26px}
   .cards{display:grid;grid-template-columns:repeat(4,1fr);gap:13px}.card{background:#fff;border:1px solid var(--line);border-radius:14px;padding:20px}.card .tag{color:var(--teal);font-size:10px;font-weight:700;letter-spacing:.12em;text-transform:uppercase}.card h3{font-family:Georgia,serif;font-size:21px;line-height:1.14;margin:8px 0 8px;letter-spacing:-.015em}.card p{font-size:12.8px;color:#516878;margin:0}
   .sample{display:grid;grid-template-columns:.86fr 1.14fr;gap:34px;align-items:center;margin-top:45px;background:#fff;border:1px solid var(--line);border-radius:20px;padding:31px 34px}.sample .sample-label{color:var(--teal);font-size:11px;text-transform:uppercase;letter-spacing:.14em;font-weight:700}.sample h2{font-size:33px;margin:8px 0 11px}.sample p{font-family:Georgia,serif;font-size:18px;line-height:1.53;color:#324d60;margin:0 0 11px}.sample a{font-weight:700}
-  .subscribe{margin-top:42px;background:var(--navy);border-radius:20px;padding:35px 37px;color:#fff;display:flex;justify-content:space-between;align-items:center;gap:25px}.subscribe h2{color:#fff;font-size:30px;margin-bottom:8px}.subscribe p{color:#c7d9e4;margin:0;font-size:14px;max-width:630px}.subscribe .btn{white-space:nowrap}
+  .updates{margin-top:42px;background:#fff;border:1px solid var(--line);border-radius:20px;padding:32px 35px;display:grid;grid-template-columns:.9fr 1.1fr;gap:34px;align-items:center}.updates .tagline{color:var(--teal);font-size:11px;text-transform:uppercase;letter-spacing:.14em;font-weight:700}.updates h2{font-size:32px;margin:7px 0 9px}.updates p{margin:0;color:#506779;font-size:13.5px}.signup-row{display:flex;gap:8px;flex-wrap:wrap;margin-top:5px}.signup-row input[type=email]{flex:1;min-width:220px;border:1px solid #b8ccd5;border-radius:12px;padding:13px 15px;font:inherit;font-size:14px;background:#fbfdfe;color:var(--ink)}.signup-row input[type=email]:focus{outline:2px solid rgba(14,143,138,.35);border-color:var(--teal)}.signup-row button{border:0;background:var(--teal);color:#fff;border-radius:12px;padding:13px 19px;font:inherit;font-weight:700;font-size:13.5px;cursor:pointer}.signup-row button:disabled{opacity:.55;cursor:wait}.consent{display:flex;align-items:flex-start;gap:8px;font-size:11.5px!important;line-height:1.45;color:#637584!important;margin-top:11px!important}.consent input{margin-top:3px;accent-color:var(--teal)}.signup-status{min-height:19px;margin-top:8px!important;font-size:12.5px!important;font-weight:600;color:#087b77!important}.honeypot{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}.subscribe{margin-top:42px;background:var(--navy);border-radius:20px;padding:35px 37px;color:#fff;display:flex;justify-content:space-between;align-items:center;gap:25px}.subscribe h2{color:#fff;font-size:30px;margin-bottom:8px}.subscribe p{color:#c7d9e4;margin:0;font-size:14px;max-width:630px}.subscribe .btn{white-space:nowrap}
   footer{border-top:1px solid var(--line);padding:26px 6vw;text-align:center;color:var(--muted);font-size:12px;line-height:1.7;background:#edf3f5}footer a{color:#087b77}
-  @media(max-width:850px){.hero-inner,.sample{grid-template-columns:1fr;gap:32px}.hero h1{font-size:58px}.book{max-width:275px}.cards{grid-template-columns:1fr 1fr}.subscribe{align-items:start;flex-direction:column}.proof{grid-template-columns:1fr}.quote{font-size:28px}}
+  @media(max-width:850px){.hero-inner,.sample,.updates{grid-template-columns:1fr;gap:26px}.hero h1{font-size:58px}.book{max-width:275px}.cards{grid-template-columns:1fr 1fr}.subscribe{align-items:start;flex-direction:column}.proof{grid-template-columns:1fr}.quote{font-size:28px}}
   @media(max-width:520px){.hero{padding-top:45px}.hero h1{font-size:48px}.hero .lead{font-size:21px}.cards{grid-template-columns:1fr}.sample{padding:25px 22px}.subscribe{padding:27px 23px}header{padding:13px 20px}header a{margin-left:10px}}
 </style>
 </head>
@@ -78,11 +78,58 @@
     </div>
   </section>
 
+  <section class="updates" id="updates">
+    <div>
+      <div class="tagline">Optional · by email</div>
+      <h2>One good story in your inbox.</h2>
+      <p>Occasional notes from Bread &amp; Bayonets: a new story worth your time, a source worth opening, or the next free reader. No spam. Unsubscribe at any time by replying “stop”. The free PDF above does not require your email.</p>
+    </div>
+    <div>
+      <form id="reader-signup" action="https://formsubmit.co/58d38bc5131c0bd46fcdd9593a2ac7ec" method="POST" novalidate>
+        <div class="signup-row">
+          <input type="email" name="email" id="reader-email" placeholder="you@example.com" autocomplete="email" maxlength="254" required aria-label="Email address">
+          <button type="submit" id="reader-submit">Send me story updates</button>
+        </div>
+        <label class="consent"><input type="checkbox" name="consent" value="yes" required><span>I agree to receive occasional story updates from Bread &amp; Bayonets by email. I can unsubscribe at any time.</span></label>
+        <div class="honeypot" aria-hidden="true"><label>Website <input type="text" name="_honey" tabindex="-1" autocomplete="off"></label></div>
+        <input type="hidden" name="_subject" value="New Ten True Stories reader subscriber">
+        <input type="hidden" name="_template" value="table">
+        <input type="hidden" name="_captcha" value="false">
+        <input type="hidden" name="source" value="bread-reader-landing">
+        <input type="hidden" name="campaign" value="ten-true-stories-2026-12">
+        <p class="signup-status" id="reader-status" role="status" aria-live="polite"></p>
+      </form>
+    </div>
+  </section>
+
   <div class="subscribe">
     <div><h2>A new true story every day.</h2><p>Bread &amp; Bayonets tells true stories of war, the sea and survival in American history. Subscribe on YouTube for the next one — and the longer documentaries behind them.</p></div>
     <a class="btn teal" href="https://www.youtube.com/@breadandbayonets?sub_confirmation=1">Subscribe on YouTube →</a>
   </div>
 </main>
-<footer>Ten True Stories is a free companion to <a href="https://www.youtube.com/@breadandbayonets">Bread &amp; Bayonets</a>. This static page collects no personal data and sets no tracking cookies. <a href="privacy.html">Privacy note</a> · <a href="read.html">Read online</a> · <a href="download/Ten-True-Stories.pdf">PDF</a></footer>
+<footer>Ten True Stories is a free companion to <a href="https://www.youtube.com/@breadandbayonets">Bread &amp; Bayonets</a>. The PDF and online reader need no account. Optional email signup is handled by FormSubmit. This site sets no tracking cookies. <a href="privacy.html">Privacy note</a> · <a href="read.html">Read online</a> · <a href="download/Ten-True-Stories.pdf">PDF</a></footer>
+<script>
+(function(){
+  var form=document.getElementById('reader-signup'); if(!form) return;
+  var status=document.getElementById('reader-status'); var btn=document.getElementById('reader-submit');
+  form.addEventListener('submit',function(event){
+    event.preventDefault();
+    if(!form.reportValidity()) return;
+    status.textContent='Sending…'; btn.disabled=true; var original=btn.textContent; btn.textContent='Sending…';
+    var data=new FormData(form);
+    fetch('https://formsubmit.co/ajax/58d38bc5131c0bd46fcdd9593a2ac7ec',{method:'POST',body:data,headers:{'Accept':'application/json'}})
+      .then(function(r){return r.json().then(function(j){return {ok:r.ok,j:j};});})
+      .then(function(result){
+        if(result.ok && String(result.j.success)==='true'){
+          form.reset(); status.textContent='Thank you — you are on the list. Watch your inbox for the next true story.';
+          btn.disabled=false; btn.textContent=original;
+        } else { throw new Error(result.j.message || 'Submission failed'); }
+      }).catch(function(){
+        status.textContent='Could not send right now. Please try again, or subscribe on YouTube below.';
+        btn.disabled=false; btn.textContent=original;
+      });
+  });
+})();
+</script>
 </body>
 </html>
