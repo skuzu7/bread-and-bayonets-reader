@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ten True Stories — Free reader from Bread &amp; Bayonets</title>
+<meta name="description" content="Ten true stories of war, the sea, the frontier, and the choices that changed everything. A free reader from Bread &amp; Bayonets.">
+<meta property="og:title" content="Ten True Stories — A free Bread &amp; Bayonets reader">
+<meta property="og:description" content="Ordinary people. Impossible choices. What happened next. Free PDF and online reader.">
+<meta property="og:type" content="website">
+<style>
+  :root{--ink:#11283a;--navy:#0b1f33;--teal:#0e8f8a;--gold:#e0a526;--muted:#5f7282;--line:#dbe6eb;--paper:#f4f8f9}
+  *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:#f1f6f7;color:var(--ink);font-family:"Segoe UI",system-ui,Arial,sans-serif;line-height:1.55}
+  a{color:#087b77} header{background:var(--navy);color:#fff;padding:15px 6vw;display:flex;justify-content:space-between;align-items:center;gap:16px}
+  .brand{display:flex;align-items:center;gap:11px;font-weight:700;letter-spacing:.09em;text-transform:uppercase;font-size:12px}.brand img{width:35px;height:35px;border-radius:50%;object-fit:cover;border:1px solid rgba(255,255,255,.5)}header a{color:#dcebea;text-decoration:none;font-size:13px;margin-left:18px}
+  .hero{position:relative;overflow:hidden;background:radial-gradient(circle at 75% 18%,rgba(224,165,38,.24),transparent 24%),radial-gradient(circle at 16% 100%,rgba(14,143,138,.42),transparent 38%),linear-gradient(140deg,#081827,#102f4a 55%,#0d4e56);color:#fff;padding:68px 6vw 72px}
+  .hero-inner{max-width:1180px;margin:0 auto;display:grid;grid-template-columns:1.22fr .78fr;gap:56px;align-items:center}
+  .eyebrow{font-size:11px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:#86d7cf;margin-bottom:18px}.hero h1{font-family:Georgia,serif;font-size:76px;line-height:.94;letter-spacing:-.04em;margin:0 0 23px}.hero h1 span{color:#ffd175}.hero .lead{font-family:Georgia,serif;font-size:25px;line-height:1.35;color:#d9e9f2;max-width:660px;margin:0 0 29px}.hero .small{color:#afc9d9;font-size:13.5px;margin-top:16px}
+  .buttons{display:flex;gap:11px;flex-wrap:wrap}.btn{display:inline-block;background:var(--gold);color:#10263a;font-weight:700;text-decoration:none;border-radius:999px;padding:14px 25px;font-size:14px;box-shadow:0 8px 24px rgba(0,0,0,.12)}.btn.alt{background:transparent;color:#e7f2f5;border:1px solid rgba(255,255,255,.33);box-shadow:none}.btn.teal{background:var(--teal);color:white}
+  .book{position:relative;max-width:345px;margin:0 auto}.book img{display:block;width:100%;height:auto;border-radius:5px;box-shadow:0 28px 52px rgba(0,0,0,.38),0 3px 0 #e0a526;transform:rotate(3deg)}.book:before{content:"";position:absolute;inset:16px -16px -16px 16px;border:1px solid rgba(255,255,255,.22);border-radius:4px;transform:rotate(5deg)}
+  main{max-width:1180px;margin:0 auto;padding:0 6vw 60px}.quote{margin:0;padding:44px 0 36px;border-bottom:1px solid var(--line);font-family:Georgia,serif;font-size:33px;line-height:1.18;letter-spacing:-.02em;max-width:900px}.quote span{color:var(--teal)}
+  .proof{display:grid;grid-template-columns:repeat(3,1fr);gap:15px;margin:-1px 0 34px}.proof div{padding:26px 24px;background:#fff;border:1px solid var(--line);border-top:0}.proof strong{display:block;font-family:Georgia,serif;font-size:31px;line-height:1}.proof span{display:block;color:var(--muted);font-size:12px;margin-top:6px}
+  section h2{font-family:Georgia,serif;font-size:39px;line-height:1.1;letter-spacing:-.025em;margin:0 0 15px}.section-lead{font-size:16.5px;color:#43596b;max-width:760px;margin:0 0 26px}
+  .cards{display:grid;grid-template-columns:repeat(4,1fr);gap:13px}.card{background:#fff;border:1px solid var(--line);border-radius:14px;padding:20px}.card .tag{color:var(--teal);font-size:10px;font-weight:700;letter-spacing:.12em;text-transform:uppercase}.card h3{font-family:Georgia,serif;font-size:21px;line-height:1.14;margin:8px 0 8px;letter-spacing:-.015em}.card p{font-size:12.8px;color:#516878;margin:0}
+  .sample{display:grid;grid-template-columns:.86fr 1.14fr;gap:34px;align-items:center;margin-top:45px;background:#fff;border:1px solid var(--line);border-radius:20px;padding:31px 34px}.sample .sample-label{color:var(--teal);font-size:11px;text-transform:uppercase;letter-spacing:.14em;font-weight:700}.sample h2{font-size:33px;margin:8px 0 11px}.sample p{font-family:Georgia,serif;font-size:18px;line-height:1.53;color:#324d60;margin:0 0 11px}.sample a{font-weight:700}
+  .subscribe{margin-top:42px;background:var(--navy);border-radius:20px;padding:35px 37px;color:#fff;display:flex;justify-content:space-between;align-items:center;gap:25px}.subscribe h2{color:#fff;font-size:30px;margin-bottom:8px}.subscribe p{color:#c7d9e4;margin:0;font-size:14px;max-width:630px}.subscribe .btn{white-space:nowrap}
+  footer{border-top:1px solid var(--line);padding:26px 6vw;text-align:center;color:var(--muted);font-size:12px;line-height:1.7;background:#edf3f5}footer a{color:#087b77}
+  @media(max-width:850px){.hero-inner,.sample{grid-template-columns:1fr;gap:32px}.hero h1{font-size:58px}.book{max-width:275px}.cards{grid-template-columns:1fr 1fr}.subscribe{align-items:start;flex-direction:column}.proof{grid-template-columns:1fr}.quote{font-size:28px}}
+  @media(max-width:520px){.hero{padding-top:45px}.hero h1{font-size:48px}.hero .lead{font-size:21px}.cards{grid-template-columns:1fr}.sample{padding:25px 22px}.subscribe{padding:27px 23px}header{padding:13px 20px}header a{margin-left:10px}}
+</style>
+</head>
+<body>
+<header>
+  <div class="brand"><img src="assets/bread-avatar.jpg" alt="">Bread &amp; Bayonets</div>
+  <nav><a href="read.html">Read online</a><a href="download/Ten-True-Stories.pdf">Free PDF</a></nav>
+</header>
+<section class="hero">
+  <div class="hero-inner">
+    <div>
+      <div class="eyebrow">A free reader from Bread &amp; Bayonets</div>
+      <h1>Ten <span>True</span><br>Stories</h1>
+      <p class="lead">Ordinary people. Impossible choices. What happened next.</p>
+      <div class="buttons"><a class="btn" href="download/Ten-True-Stories.pdf">Download the free PDF →</a><a class="btn alt" href="read.html">Read it online</a></div>
+      <div class="small">15 pages · 10 stories · no email required · no tracking</div>
+    </div>
+    <div class="book"><a href="download/Ten-True-Stories.pdf"><img src="assets/reader-cover.png" alt="Cover of Ten True Stories, a free Bread and Bayonets reader"></a></div>
+  </div>
+</section>
+<main>
+  <p class="quote">History is not a list of dates. It is <span>a knock at a door</span>, a plane every sixty-two seconds, a pigeon that gets up again.</p>
+  <div class="proof">
+    <div><strong>10</strong><span>original chapters, adapted from published Bread &amp; Bayonets stories</span></div>
+    <div><strong>4 min</strong><span>average reading time per story — short enough for a coffee break</span></div>
+    <div><strong>Free</strong><span>PDF and web reader, with links to the videos and original sources</span></div>
+  </div>
+
+  <section>
+    <div class="eyebrow">Inside the reader</div>
+    <h2>Ten decisions that still feel close.</h2>
+    <p class="section-lead">A German mother opens her door on Christmas Eve 1944. A pilot disobeys an order over the Philippine Sea. A city of two million is fed from the sky. A family twists hay into stove sticks to survive a Dakota winter.</p>
+    <div class="cards">
+      <article class="card"><div class="tag">War · 1944</div><h3>The Knock on Christmas Eve</h3><p>Enemy soldiers at one door — and a choice no manual covered.</p></article>
+      <article class="card"><div class="tag">War · 1945</div><h3>The Pilot Who Landed Anyway</h3><p>The order said no. The sharks said something else.</p></article>
+      <article class="card"><div class="tag">The Cold War · 1949</div><h3>One Plane Every 62 Seconds</h3><p>How Berlin was supplied from the sky.</p></article>
+      <article class="card"><div class="tag">The frontier · 1880–81</div><h3>The Hay That Kept a House Alive</h3><p>Nine people, one long winter, a coffee mill.</p></article>
+    </div>
+  </section>
+
+  <section class="sample">
+    <div>
+      <div class="sample-label">A short excerpt</div>
+      <h2>“We are holding our own.”</h2>
+    </div>
+    <div>
+      <p>On November 10, 1975, the freighter Arthur M. Anderson was the only ship close enough to follow the Edmund Fitzgerald on radar. “We are holding our own,” the Fitzgerald reported. Minutes later she was gone, with all 29 men.</p>
+      <p>The Anderson had already reached safety in Whitefish Bay when the Coast Guard asked her to turn back into the storm. <strong>She went.</strong></p>
+      <a href="read.html#story-07">Continue reading chapter 07 →</a>
+    </div>
+  </section>
+
+  <div class="subscribe">
+    <div><h2>A new true story every day.</h2><p>Bread &amp; Bayonets tells true stories of war, the sea and survival in American history. Subscribe on YouTube for the next one — and the longer documentaries behind them.</p></div>
+    <a class="btn teal" href="https://www.youtube.com/@breadandbayonets?sub_confirmation=1">Subscribe on YouTube →</a>
+  </div>
+</main>
+<footer>Ten True Stories is a free companion to <a href="https://www.youtube.com/@breadandbayonets">Bread &amp; Bayonets</a>. This static page collects no personal data and sets no tracking cookies. <a href="privacy.html">Privacy note</a> · <a href="read.html">Read online</a> · <a href="download/Ten-True-Stories.pdf">PDF</a></footer>
+</body>
+</html>
