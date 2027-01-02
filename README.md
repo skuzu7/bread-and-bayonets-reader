@@ -4,7 +4,7 @@ Live site: https://skuzu7.github.io/bread-and-bayonets-reader/
 
 - `index.html` — landing page with a direct PDF download, an optional e-mail signup, and YouTube subscription CTA.
 - `read.html` — the full online reader (10 chapters).
-- `download/Ten-True-Stories.pdf` — 15-page print-ready PDF (cover, introduction, contents, 10 chapters, closing page, back cover).
+- `download/Ten-True-Stories.pdf` — 16-page print-ready PDF (cover, introduction, contents, 10 chapters, closing page, audiobook page, back cover).
 - `privacy.html` — privacy note including the optional FormSubmit email signup.
 - `assets/` — Bread & Bayonets avatar and a cover preview generated from the PDF.
 - `sitemap.xml`, `robots.txt` — discovery basics.
